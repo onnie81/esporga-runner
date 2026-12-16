@@ -1,0 +1,12 @@
+[submodule "externals/lodepng"]
+	path = externals/lodepng
+	url = https://github.com/lvandeve/lodepng.git
+[submodule "externals/libretro-common"]
+	path = externals/libretro-common
+	url = https://github.com/libretro/libretro-common.git
+[submodule "externals/Vulkan-Headers"]
+	path = externals/Vulkan-Headers
+	url = https://github.com/KhronosGroup/Vulkan-Headers.git
+[submodule "externals/libadrenotools"]
+	path = externals/libadrenotools
+	url = https://github.com/bylaws/libadrenotools.git
